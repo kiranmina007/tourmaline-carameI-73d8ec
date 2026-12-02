@@ -1,14 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030b17">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trade With Amruta - Join Telegram Channel</title>
 
-    <title>Stock Market</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <!-- Meta Pixel Code -->
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #030b17;
+    color: #fff;
+}
+
+/* BACKGROUND */
+.scene {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 25px 18px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center,
+        rgba(0, 100, 170, .14),
+        transparent 48%),
+        #030b17;
+}
+
+/* DOT GRID */
+.scene::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: radial-gradient(
+        rgba(0, 160, 220, .35) 1.2px,
+        transparent 1.2px
+    );
+    background-size: 22px 22px;
+    opacity: .48;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 15%,
+        black 95%
+    );
+}
+
+/* DIAGONAL LINES */
+.bg-lines {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            135deg,
+            transparent 0%,
+            transparent 21.9%,
+            rgba(0, 211, 255, .9) 22%,
+            transparent 22.15%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 0%,
+            transparent 32%,
+            rgba(0, 174, 232, .6) 32.08%,
+            transparent 32.18%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 0%,
+            transparent 69%,
+            rgba(0, 174, 232, .65) 69.08%,
+            transparent 69.18%
+        );
+}
+
+/* MAIN CONTENT */
+.content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    animation: appear .8s ease both;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    width: min(100%, 448px);
+    padding: 32px 26px 27px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(0, 174, 255, .42);
+    border-radius: 32px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(12, 32, 55, .97),
+            rgba(3, 15, 30, .98)
+        );
+    box-shadow:
+        0 20px 60px rgba(0, 125, 255, .13),
+        inset 0 1px 0 rgba(255,255,255,.04);
+}
+
+/* PROFILE PHOTO */
+.photo-wrap {
+    width: 152px;
+    height: 152px;
+    padding: 5px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #04d9ff,
+        #0877d9,
+        #04d9ff
+    );
+    box-shadow:
+        0 0 18px rgba(0, 204, 255, .75),
+        0 0 40px rgba(0, 145, 255, .25);
+    animation: photo-glow 3s ease-in-out infinite;
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #071729;
+}
+
+/* NAME UNDER PHOTO */
+.profile-name {
+    margin-top: 23px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: clamp(27px, 4vw, 40px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: .5px;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 0 3px 18px rgba(0, 160, 255, .17);
+}
+
+/* TELEGRAM BUTTON */
+.join-button {
+    position: relative;
+    width: 100%;
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 15px 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.3);
+    background: linear-gradient(
+        105deg,
+        #22d6f3 0%,
+        #139de9 50%,
+        #0870db 100%
+    );
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 750;
+    box-shadow:
+        0 10px 30px rgba(0, 142, 255, .28),
+        inset 0 1px 1px rgba(255,255,255,.3);
+    transition: transform .25s ease, filter .25s ease;
+    animation: button-glow 3s ease-in-out infinite;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.join-button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+.join-button:active {
+    transform: scale(.98);
+}
+
+.telegram-icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.button-divider {
+    width: 1px;
+    height: 34px;
+    background: rgba(255,255,255,.55);
+}
+
+/* MADE BY BADGE */
+.made-by {
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 7px 17px;
+    border-radius: 999px;
+    border: 1px solid rgba(0, 165, 240, .65);
+    background: rgba(5, 19, 35, .94);
+    color: #9aafc2;
+    font-size: 13px;
+    box-shadow: 0 5px 24px rgba(0, 135, 255, .12);
+}
+
+.made-icon {
+    width: 24px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #092b45;
+    color: #18cfff;
+    font-size: 15px;
+    box-shadow: 0 0 12px rgba(0, 190, 255, .3);
+}
+
+.made-by strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* ANIMATIONS */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes photo-glow {
+    0%, 100% {
+        box-shadow:
+            0 0 18px rgba(0, 204, 255, .65),
+            0 0 40px rgba(0, 145, 255, .20);
+    }
+    50% {
+        box-shadow:
+            0 0 25px rgba(0, 204, 255, .95),
+            0 0 52px rgba(0, 145, 255, .32);
+    }
+}
+
+@keyframes button-glow {
+    0%, 100% {
+        box-shadow: 0 10px 30px rgba(0,142,255,.25);
+    }
+    50% {
+        box-shadow: 0 12px 38px rgba(0,142,255,.48);
+    }
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .scene {
+        padding: 20px 17px;
+    }
+
+    .content {
+        gap: 23px;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 390px;
+        padding: 29px 20px 23px;
+        border-radius: 27px;
+    }
+
+    .photo-wrap {
+        width: 130px;
+        height: 130px;
+    }
+
+    .profile-name {
+        margin-top: 20px;
+        margin-bottom: 15px;
+        font-size: 29px;
+    }
+
+    .join-button {
+        min-height: 66px;
+        gap: 14px;
+        padding: 13px 15px;
+        font-size: 18px;
+    }
+
+    .telegram-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .button-divider {
+        height: 30px;
+    }
+
+    .made-by {
+        font-size: 12px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+
+<!-- META PIXEL CODE -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -18,497 +356,94 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '28289674200721986');
+
+fbq('init', '2620395111707116');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=28289674200721986&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2620395111707116&ev=PageView&noscript=1"
+/>
+</noscript>
+<!-- END META PIXEL -->
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        html,
-        body {
-            width: 100%;
-            min-height: 100%;
-            margin: 0;
-            padding: 0;
-            overflow-x: hidden;
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: #050505;
-            color: #fff;
-        }
-
-        .bg-overlay {
-            position: fixed;
-            inset: 0;
-            background:
-                radial-gradient(circle at top, rgba(220, 30, 45, 0.18), transparent 40%),
-                linear-gradient(135deg, #050505, #111111);
-            z-index: -1;
-        }
-
-        .main-section {
-            width: 100%;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 25px 12px;
-        }
-
-        .main-section .container {
-            width: 100%;
-            max-width: 100%;
-            padding-left: 0;
-            padding-right: 0;
-        }
-
-        .main-box {
-            width: 100%;
-            max-width: 480px;
-            margin: 0 auto;
-            background: rgba(20, 20, 20, 0.96);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 22px;
-            padding: 28px 22px;
-            text-align: center;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.55);
-        }
-
-        .logo-box {
-            position: relative;
-            width: 115px;
-            height: 115px;
-            margin: 0 auto 15px;
-        }
-
-        .logo {
-            width: 115px;
-            height: 115px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 3px solid #e53935;
-            display: block;
-        }
-
-        .verify {
-            position: absolute;
-            right: 2px;
-            bottom: 4px;
-            width: 30px;
-            height: 30px;
-            background: #e53935;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 3px solid #141414;
-            font-size: 13px;
-        }
-
-        .title {
-            margin: 8px 0;
-            font-size: 30px;
-            font-weight: 800;
-            line-height: 1.2;
-        }
-
-        .red {
-            color: #ef3b3b;
-        }
-
-        .white {
-            color: #fff;
-        }
-
-        .users,
-        .trusted {
-            font-size: 14px;
-            margin-top: 8px;
-            color: #d6d6d6;
-            line-height: 1.5;
-        }
-
-        .users i,
-        .trusted i {
-            color: #ef3b3b;
-            margin-right: 6px;
-        }
-
-        .hindi {
-            margin: 22px 0 17px;
-            font-size: 15px;
-            line-height: 1.7;
-            color: #eeeeee;
-        }
-
-        .download-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            width: 100%;
-            min-height: 52px;
-            padding: 15px 14px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, #e53935, #b71c1c);
-            color: #fff;
-            text-decoration: none;
-            font-size: 17px;
-            font-weight: 700;
-            line-height: 1.3;
-            box-shadow: 0 8px 25px rgba(229, 57, 53, 0.28);
-            transition: 0.25s ease;
-        }
-
-        .download-btn:hover {
-            color: #fff;
-            transform: translateY(-2px);
-        }
-
-        .download-btn i {
-            flex-shrink: 0;
-        }
-
-        .feature-box {
-            margin-top: 20px;
-            padding: 15px;
-            background: #101010;
-            border-radius: 15px;
-            border: 1px solid rgba(255,255,255,0.08);
-        }
-
-        .feature-item {
-            text-align: left;
-            font-size: 13px;
-            color: #e5e5e5;
-            padding: 9px 4px;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.5;
-        }
-
-        .feature-item:last-child {
-            border-bottom: none;
-        }
-
-        .feature-item i {
-            color: #ef3b3b;
-            margin-right: 9px;
-            width: 18px;
-        }
-
-        .footer-box {
-            margin-top: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            color: #999;
-            font-size: 11px;
-            line-height: 1.5;
-        }
-
-        .footer-box i {
-            color: #e53935;
-            font-size: 18px;
-            flex-shrink: 0;
-        }
-
-        .footer-box p {
-            margin: 0;
-        }
-
-        /* Mobile */
-        @media (max-width: 576px) {
-
-            .main-section {
-                min-height: 100vh;
-                padding: 15px 10px;
-                align-items: flex-start;
-            }
-
-            .main-section .container {
-                margin-top: 10px;
-            }
-
-            .main-box {
-                width: 100%;
-                max-width: 100%;
-                padding: 24px 15px;
-                border-radius: 18px;
-            }
-
-            .logo-box,
-            .logo {
-                width: 100px;
-                height: 100px;
-            }
-
-            .logo-box {
-                margin-bottom: 14px;
-            }
-
-            .verify {
-                width: 28px;
-                height: 28px;
-                right: 0;
-                bottom: 3px;
-                font-size: 12px;
-            }
-
-            .title {
-                font-size: 26px;
-                margin: 7px 0;
-            }
-
-            .users,
-            .trusted {
-                font-size: 13px;
-            }
-
-            .hindi {
-                font-size: 14px;
-                margin: 18px 0 15px;
-            }
-
-            .download-btn {
-                min-height: 50px;
-                padding: 14px 10px;
-                gap: 9px;
-                font-size: 15px;
-                border-radius: 11px;
-            }
-
-            .feature-box {
-                margin-top: 18px;
-                padding: 12px;
-            }
-
-            .feature-item {
-                font-size: 12px;
-                padding: 9px 2px;
-            }
-
-            .feature-item i {
-                margin-right: 7px;
-                width: 16px;
-            }
-
-            .footer-box {
-                margin-top: 19px;
-                gap: 8px;
-                font-size: 10px;
-            }
-
-            .footer-box i {
-                font-size: 16px;
-            }
-        }
-
-        /* Small Mobile */
-        @media (max-width: 360px) {
-
-            .main-section {
-                padding: 10px 8px;
-            }
-
-            .main-box {
-                padding: 21px 12px;
-            }
-
-            .logo-box,
-            .logo {
-                width: 92px;
-                height: 92px;
-            }
-
-            .title {
-                font-size: 24px;
-            }
-
-            .users,
-            .trusted {
-                font-size: 12px;
-            }
-
-            .download-btn {
-                font-size: 14px;
-                gap: 7px;
-                padding: 13px 8px;
-            }
-
-            .feature-item {
-                font-size: 11px;
-            }
-
-            .footer-box {
-                font-size: 9px;
-            }
-        }
-    </style>
+<!-- AUTO TELEGRAM REDIRECT -->
+<script>
+setTimeout(function(){
+    window.location.href = "https://t.me/+N6Ziyhh6-tY1OWM9?start";
+}, 30000);
+</script>
 
 </head>
 
 <body>
 
-<div class="bg-overlay"></div>
+<main class="scene">
 
-<section class="main-section">
+    <div class="bg-lines"></div>
 
-    <div class="container">
+    <section class="content">
 
-        <div class="row justify-content-center">
+        <!-- PROFILE CARD -->
+        <div class="profile-card">
 
-            <div class="col-12">
-
-                <div class="main-box">
-
-                    <!-- Logo -->
-                    <div class="logo-box">
-
-                        <img src="https://i.ibb.co/Jjn0kZxR/logo.png"
-                             class="logo img-fluid"
-                             alt="Stock Market">
-
-                        <div class="verify">
-                            <i class="fa-solid fa-check"></i>
-                        </div>
-
-                    </div>
-
-                    <!-- Heading -->
-                    <h1 class="title">
-
-                        <span>-</span>
-                        <span class="red">Stock Wale</span>
-                        <span class="white">Bhaiyaa</span>
-                        <span>-</span>
-
-                    </h1>
-
-                    <!-- Users -->
-                    <div class="users">
-
-                        <i class="fa-solid fa-users"></i>
-                        100K+ Active Members
-
-                    </div>
-
-                    <!-- Trusted -->
-                    <div class="trusted">
-
-                        <i class="fa-solid fa-chart-line"></i>
-                        Smart Market Insights & Trading Ideas
-
-                    </div>
-
-                    <!-- Hindi -->
-                    <p class="hindi">
-
-                    </p>
-
-                    <!-- Join -->
-                    <a href="https://t.me/+HRpHcrU5FWAzOGE9"
-                       class="download-btn">
-
-                        <i class="fa-brands fa-telegram"></i>
-
-                        Join Now For Free Telegram
-
-                        <i class="fa-solid fa-arrow-right"></i>
-
-                    </a>
-
-                    <!-- Features -->
-                    <div class="feature-box">
-
-                        <div class="feature-item">
-
-                            <i class="fa-solid fa-bolt"></i>
-                            Daily Market Updates & Analysis
-
-                        </div>
-
-                        <div class="feature-item">
-
-                            <i class="fa-solid fa-chart-line"></i>
-                            Nifty & Bank Nifty Market Insights
-
-                        </div>
-
-                        <div class="feature-item">
-
-                            <i class="fa-solid fa-bullseye"></i>
-                            Stocks & Market Watchlist Ideas
-
-                        </div>
-
-                        <div class="feature-item">
-
-                            <i class="fa-solid fa-clock"></i>
-                            Regular Market Updates
-
-                        </div>
-
-                    </div>
-
-                    <!-- Join -->
-                    <a href="https://t.me/+HRpHcrU5FWAzOGE9"
-                       class="download-btn mt-4">
-
-                        <i class="fa-brands fa-telegram"></i>
-
-                        Join Now For Free Telegram
-
-                        <i class="fa-solid fa-arrow-right"></i>
-
-                    </a>
-
-                    <!-- Footer -->
-                    <div class="footer-box">
-
-                        <i class="fa-solid fa-shield-halved"></i>
-
-                        <div>
-
-                            <p>Market information is provided for educational purposes only.</p>
-
-                            <p>Please do your own research before making investment decisions.</p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+            <!-- ORIGINAL PHOTO -->
+            <div class="photo-wrap">
+                <img
+                    class="photo"
+                    src="https://onlinemarketing0q-beep.github.io/gujratitrader-v1/logo.png"
+                    alt="Grow Market Profile"
+                >
             </div>
+
+            <!-- NAME UNDER PHOTO -->
+            <h1 class="profile-name">
+               Gujrati Trader
+            </h1>
+
+            <!-- JOIN TELEGRAM BUTTON -->
+            <a
+                class="join-button"
+                href="https://t.meN6Ziyhh6-tY1OWM9?start"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <svg
+                    class="telegram-icon"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                >
+                    <path
+                        fill="currentColor"
+                        d="M21.7 3.3 2.9 10.6c-1.3.5-1.3 1.4-.2 1.8l4.8 1.5 1.8 5.6c.2.7.4.9.9.9.4 0 .6-.2.9-.5l2.7-2.6 5.1 3.7c.9.5 1.5.2 1.7-.9L23 4.6c.3-1.1-.4-1.7-1.3-1.3ZM9 13.5l9.9-6.2-7.8 7.3-.3 3.5L9 13.5Z"
+                    />
+                </svg>
+
+                <span class="button-divider"></span>
+
+                <span>Join Now</span>
+
+            </a>
 
         </div>
 
-    </div>
+        <!-- MADE BY BADGE -->
+        <div class="made-by">
 
-</section>
+            <span class="made-icon">⚡</span>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <span>Made By</span>
+
+            <strong>Ads2Laabh</strong>
+
+        </div>
+
+    </section>
+
+</main>
 
 </body>
 </html>
