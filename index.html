@@ -1,352 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#030b17">
 
-<title>Trade With Amruta - Join Telegram Channel</title>
+<title>King Of Nifty</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-html, body {
-    width: 100%;
-    min-height: 100%;
-}
-
-body {
-    min-height: 100vh;
-    min-height: 100svh;
-    display: grid;
-    place-items: center;
-    overflow: hidden;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #030b17;
-    color: #fff;
-}
-
-/* BACKGROUND */
-.scene {
-    position: relative;
-    isolation: isolate;
-    width: 100%;
-    min-height: 100vh;
-    min-height: 100svh;
-    display: grid;
-    place-items: center;
-    padding: 25px 18px;
-    overflow: hidden;
-    background:
-        radial-gradient(ellipse at center,
-        rgba(0, 100, 170, .14),
-        transparent 48%),
-        #030b17;
-}
-
-/* DOT GRID */
-.scene::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-image: radial-gradient(
-        rgba(0, 160, 220, .35) 1.2px,
-        transparent 1.2px
-    );
-    background-size: 22px 22px;
-    opacity: .48;
-    mask-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        black 15%,
-        black 95%
-    );
-}
-
-/* DIAGONAL LINES */
-.bg-lines {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background:
-        linear-gradient(
-            135deg,
-            transparent 0%,
-            transparent 21.9%,
-            rgba(0, 211, 255, .9) 22%,
-            transparent 22.15%
-        ),
-        linear-gradient(
-            135deg,
-            transparent 0%,
-            transparent 32%,
-            rgba(0, 174, 232, .6) 32.08%,
-            transparent 32.18%
-        ),
-        linear-gradient(
-            135deg,
-            transparent 0%,
-            transparent 69%,
-            rgba(0, 174, 232, .65) 69.08%,
-            transparent 69.18%
-        );
-}
-
-/* MAIN CONTENT */
-.content {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-    animation: appear .8s ease both;
-}
-
-/* PROFILE CARD */
-.profile-card {
-    width: min(100%, 448px);
-    padding: 32px 26px 27px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    border: 1px solid rgba(0, 174, 255, .42);
-    border-radius: 32px;
-    background:
-        linear-gradient(
-            145deg,
-            rgba(12, 32, 55, .97),
-            rgba(3, 15, 30, .98)
-        );
-    box-shadow:
-        0 20px 60px rgba(0, 125, 255, .13),
-        inset 0 1px 0 rgba(255,255,255,.04);
-}
-
-/* PROFILE PHOTO */
-.photo-wrap {
-    width: 152px;
-    height: 152px;
-    padding: 5px;
-    border-radius: 50%;
-    background: linear-gradient(
-        135deg,
-        #04d9ff,
-        #0877d9,
-        #04d9ff
-    );
-    box-shadow:
-        0 0 18px rgba(0, 204, 255, .75),
-        0 0 40px rgba(0, 145, 255, .25);
-    animation: photo-glow 3s ease-in-out infinite;
-}
-
-.photo {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center;
-    border: 3px solid #071729;
-}
-
-/* NAME UNDER PHOTO */
-.profile-name {
-    margin-top: 23px;
-    margin-bottom: 15px;
-    text-align: center;
-    font-size: clamp(27px, 4vw, 40px);
-    line-height: 1.2;
-    font-weight: 800;
-    letter-spacing: .5px;
-    color: #fff;
-    text-transform: uppercase;
-    text-shadow: 0 3px 18px rgba(0, 160, 255, .17);
-}
-
-/* TELEGRAM BUTTON */
-.join-button {
-    position: relative;
-    width: 100%;
-    min-height: 72px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    padding: 15px 22px;
-    border-radius: 999px;
-    border: 1px solid rgba(255,255,255,.3);
-    background: linear-gradient(
-        105deg,
-        #22d6f3 0%,
-        #139de9 50%,
-        #0870db 100%
-    );
-    color: #fff;
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: 750;
-    box-shadow:
-        0 10px 30px rgba(0, 142, 255, .28),
-        inset 0 1px 1px rgba(255,255,255,.3);
-    transition: transform .25s ease, filter .25s ease;
-    animation: button-glow 3s ease-in-out infinite;
-    -webkit-tap-highlight-color: transparent;
-}
-
-.join-button:hover {
-    transform: translateY(-3px);
-    filter: brightness(1.1);
-}
-
-.join-button:active {
-    transform: scale(.98);
-}
-
-.telegram-icon {
-    width: 28px;
-    height: 28px;
-    flex-shrink: 0;
-}
-
-.button-divider {
-    width: 1px;
-    height: 34px;
-    background: rgba(255,255,255,.55);
-}
-
-/* MADE BY BADGE */
-.made-by {
-    min-height: 43px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 11px;
-    padding: 7px 17px;
-    border-radius: 999px;
-    border: 1px solid rgba(0, 165, 240, .65);
-    background: rgba(5, 19, 35, .94);
-    color: #9aafc2;
-    font-size: 13px;
-    box-shadow: 0 5px 24px rgba(0, 135, 255, .12);
-}
-
-.made-icon {
-    width: 24px;
-    height: 24px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: #092b45;
-    color: #18cfff;
-    font-size: 15px;
-    box-shadow: 0 0 12px rgba(0, 190, 255, .3);
-}
-
-.made-by strong {
-    color: #fff;
-    font-weight: 700;
-}
-
-/* ANIMATIONS */
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(18px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes photo-glow {
-    0%, 100% {
-        box-shadow:
-            0 0 18px rgba(0, 204, 255, .65),
-            0 0 40px rgba(0, 145, 255, .20);
-    }
-    50% {
-        box-shadow:
-            0 0 25px rgba(0, 204, 255, .95),
-            0 0 52px rgba(0, 145, 255, .32);
-    }
-}
-
-@keyframes button-glow {
-    0%, 100% {
-        box-shadow: 0 10px 30px rgba(0,142,255,.25);
-    }
-    50% {
-        box-shadow: 0 12px 38px rgba(0,142,255,.48);
-    }
-}
-
-/* MOBILE */
-@media(max-width: 600px) {
-    .scene {
-        padding: 20px 17px;
-    }
-
-    .content {
-        gap: 23px;
-    }
-
-    .profile-card {
-        width: 100%;
-        max-width: 390px;
-        padding: 29px 20px 23px;
-        border-radius: 27px;
-    }
-
-    .photo-wrap {
-        width: 130px;
-        height: 130px;
-    }
-
-    .profile-name {
-        margin-top: 20px;
-        margin-bottom: 15px;
-        font-size: 29px;
-    }
-
-    .join-button {
-        min-height: 66px;
-        gap: 14px;
-        padding: 13px 15px;
-        font-size: 18px;
-    }
-
-    .telegram-icon {
-        width: 25px;
-        height: 25px;
-    }
-
-    .button-divider {
-        height: 30px;
-    }
-
-    .made-by {
-        font-size: 12px;
-    }
-}
-
-@media(prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
-}
-</style>
-
-<!-- META PIXEL CODE -->
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -356,94 +40,217 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-
 fbq('init', '2620395111707116');
 fbq('track', 'PageView');
 </script>
-
-<noscript>
-<img height="1" width="1" style="display:none"
+<noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=2620395111707116&ev=PageView&noscript=1"
-/>
-</noscript>
-<!-- END META PIXEL -->
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
 
-<!-- AUTO TELEGRAM REDIRECT -->
-<script>
-setTimeout(function(){
-    window.location.href = "https://t.me/+N6Ziyhh6-tY1OWM9?start";
-}, 30000);
-</script>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
 
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#1a0000,#3b0000,#5e0000,#8b0000);
+background-size:400% 400%;
+animation:gradientMove 12s infinite alternate;
+overflow:hidden;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+/* floating glow circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+opacity:0.6;
+animation:float 10s infinite alternate;
+}
+
+.circle1{
+width:300px;
+height:300px;
+background:#ff0000;
+top:10%;
+left:10%;
+}
+
+.circle2{
+width:250px;
+height:250px;
+background:#ff4d4d;
+bottom:10%;
+right:10%;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+100%{transform:translateY(-60px);}
+}
+
+/* glass card */
+
+.card{
+position:relative;
+width:340px;
+padding:40px 30px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.2);
+text-align:center;
+color:white;
+box-shadow:0 20px 60px rgba(0,0,0,0.6);
+animation:cardFloat 4s ease-in-out infinite;
+}
+
+@keyframes cardFloat{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+.profile{
+width:110px;
+height:110px;
+border-radius:50%;
+border:4px solid white;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+h2{
+margin-bottom:10px;
+font-size:22px;
+}
+
+.text{
+font-size:14px;
+opacity:0.9;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+/* button */
+
+.btn{
+display:inline-flex;
+align-items:center;
+gap:12px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+padding:14px 28px;
+border-radius:50px;
+font-weight:bold;
+color:white;
+text-decoration:none;
+font-size:16px;
+transition:0.4s;
+position:relative;
+overflow:hidden;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #00c6ff;
+}
+
+.btn i{
+font-size:18px;
+}
+
+/* disclaimer */
+
+.disclaimer{
+margin-top:20px;
+font-size:11px;
+opacity:0.6;
+text-align:center;
+color:white;
+}
+
+.ads{
+text-align:center;
+margin-top:5px;
+font-size:12px;
+color:white;
+}
+
+.ads a{
+color:#00c6ff;
+font-weight:bold;
+text-decoration:none;
+}
+
+</style>
 </head>
 
 <body>
 
-<main class="scene">
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
 
-    <div class="bg-lines"></div>
+<div>
 
-    <section class="content">
+<div class="card">
 
-        <!-- PROFILE CARD -->
-        <div class="profile-card">
+<!-- JPG PHOTO -->
+<img src="https://onlinemarketing0q-beep.github.io/gujratitrader-v1/logo.png" class="profile">
 
-            <!-- ORIGINAL PHOTO -->
-            <div class="photo-wrap">
-                <img
-                    class="photo"
-                    src="https://onlinemarketing0q-beep.github.io/gujratitrader-v1/logo.png"
-                    alt="Grow Market Profile"
-                >
-            </div>
+<h2>👑 Gujrati Trader 👑</h2>
 
-            <!-- NAME UNDER PHOTO -->
-            <h1 class="profile-name">
-               Gujrati Trader
-            </h1>
+<div class="text">
+📊 Daily Market Analysis & Learning<br>
+🎯 14+ Years Trading Experience<br>
+🔥 Beginner To Advanced Guidance
+</div>
 
-            <!-- JOIN TELEGRAM BUTTON -->
-            <a
-                class="join-button"
-                href="https://t.me/+N6Ziyhh6-tY1OWM9?start"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+<a class="btn" href="https://t.me/+N6Ziyhh6-tY1OWM9?start" target="_blank">
+<i class="fab fa-telegram"></i>
+Join Now
+<i class="fab fa-telegram"></i>
+</a>
 
-                <svg
-                    class="telegram-icon"
-                    viewBox="0 0 24 24"
-                    xmlns="http://www.w3.org/2000/svg"
-                    aria-hidden="true"
-                >
-                    <path
-                        fill="currentColor"
-                        d="M21.7 3.3 2.9 10.6c-1.3.5-1.3 1.4-.2 1.8l4.8 1.5 1.8 5.6c.2.7.4.9.9.9.4 0 .6-.2.9-.5l2.7-2.6 5.1 3.7c.9.5 1.5.2 1.7-.9L23 4.6c.3-1.1-.4-1.7-1.3-1.3ZM9 13.5l9.9-6.2-7.8 7.3-.3 3.5L9 13.5Z"
-                    />
-                </svg>
+</div>
 
-                <span class="button-divider"></span>
+<div class="disclaimer">
+This channel is for educational and informational purposes only.
+</div>
 
-                <span>Join Now</span>
+<div class="ads">
+Ads Managed By <a href="https://t.me/+N6Ziyhh6-tY1OWM9?start" target="_blank">भाई की (Ads Agency)</a>
+</div>
 
-            </a>
+</div>
 
-        </div>
+<script>
 
-        <!-- MADE BY BADGE -->
-        <div class="made-by">
+setTimeout(function(){
+window.location.href="https://t.me/+skvZjWJ04NkwZDk1";
+},30000);
 
-            <span class="made-icon">⚡</span>
-
-            <span>Made By</span>
-
-            <strong>Ads2Laabh</strong>
-
-        </div>
-
-    </section>
-
-</main>
+</script>
 
 </body>
+</html>
+    
+  </body>
+  
+</html>
+    
+  </body>
+  
 </html>
